@@ -1,11 +1,21 @@
+import time
+
 from pageObjects.login import LoginPage
+from pageObjects.shop import ShopPage
 
 
-def test_e2e(browserInstance):
+def test_e2e_login(browserInstance):
     driver = browserInstance
     driver.get("https://rahulshettyacademy.com/loginpagePractise/")
+    time.sleep(2)
+
     loginPage = LoginPage(driver)
     loginPage.login()
+
+    shop_page = ShopPage(driver)
+    shop_page.add_product_to_cart("Blackberry")
+    time.sleep(2)
+
 
 
 

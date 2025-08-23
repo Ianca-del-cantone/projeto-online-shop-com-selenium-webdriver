@@ -2,6 +2,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.select import Select
 
 
+
 class LoginPage:
     def __init__(self, driver):
         self.driver = driver
@@ -21,6 +22,7 @@ class LoginPage:
 
         self.driver.find_element(*self.check_box_terms).click()
         self.driver.find_element(*self.sign_button).click()
+
 
 
 
